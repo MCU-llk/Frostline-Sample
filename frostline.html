@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostline Refrigeration &amp; Appliance Repairs | Germiston</title>
+<meta name="description" content="Sample site by Kayaframe: fridge, freezer and appliance repairs in Germiston, with the price agreed first.">
+<meta name="theme-color" content="#0b3d91">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--iv:#f4f7fb;--ch:#0a1f44;--te:#0b57d0;--y:#ffc21a;--st:#e3ebf6;--sg:#d3e2f8;--ice:#d6e6fb;--mut:#4a5a73;--ln:#d3dcea;--serif:"Bodoni Moda",Georgia,serif;--head:"Plus Jakarta Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--iv);color:var(--ch);font:400 1rem/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--te);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.sb{background:var(--ch);color:var(--iv);text-align:center;padding:.6rem 1rem;font-size:.9rem}
+.sb a{color:var(--y);font-weight:600;text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:rgba(244,247,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:500 1.5rem var(--serif);text-decoration:none}.logo b{color:var(--te);font-weight:500}
+nav{display:flex;gap:1.6rem;align-items:center;font-size:.92rem}
+nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ch)}
+.btn{display:inline-block;background:var(--ch);color:#fff!important;text-decoration:none;font:600 .95rem var(--head);padding:.85rem 1.5rem;border-radius:999px;transition:transform .25s,background .25s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);background:var(--te)}
+.btn.ghost{background:transparent;color:var(--ch)!important;border:1px solid var(--ln)}.btn.ghost:hover{background:var(--st)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:4.5rem 1.25rem 4rem}
+h1{font:400 clamp(2.5rem,6vw,4.4rem)/1.04 var(--serif);letter-spacing:-.02em}
+.lead{margin-top:1.3rem;color:var(--mut);font-size:1.1rem;max-width:34rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.gauge{background:var(--ice);border-radius:28px;padding:1.8rem;text-align:center;transition:background .15s linear}
+.gauge h2{font:600 1rem var(--head);letter-spacing:0}
+.gauge small{display:block;color:var(--mut);font-size:.85rem;margin-top:.2rem}
+.temp{font:400 6rem/1 var(--serif);margin:.8rem 0 .4rem;transition:color .15s linear}
+.say{min-height:4.4rem;font-weight:500;max-width:22rem;margin:0 auto}
+input[type=range]{width:100%;margin:1rem 0 .3rem;accent-color:var(--te);height:2rem}
+.ends{display:flex;justify-content:space-between;font-size:.8rem;color:var(--mut)}
+.gauge .btn{margin-top:1.2rem}
+.pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0}
+.pills li{border:1px solid var(--ln);border-radius:999px;padding:.4rem .9rem;font-size:.85rem;color:var(--mut)}
+section{padding:4rem 0}
+h2{font:400 clamp(2rem,4vw,2.9rem)/1.1 var(--serif);letter-spacing:-.01em}
+.sub{margin-top:.8rem;color:var(--mut);max-width:34rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.card{background:var(--st);border-top:5px solid var(--te);border-radius:22px;padding:1.5rem;transition:transform .3s,box-shadow .3s}
+.card:nth-child(even){background:var(--sg);border-top-color:var(--y)}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px -16px rgba(10,31,68,.35)}
+.card h3{font:500 1.35rem var(--serif)}.card p{margin-top:.4rem;color:var(--mut);font-size:.95rem}
+.more{display:inline-block;margin-top:1rem;font:600 .9rem var(--head);color:var(--ch);text-decoration:none;border-bottom:2px solid var(--te)}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.rows>div{border-top:1px solid var(--ln);padding:1.2rem 0}.rows h3{font:500 1.4rem var(--serif)}.rows p{color:var(--mut);margin-top:.3rem}
+.est{background:#fff;border-radius:22px;padding:1.6rem;border:1px solid var(--ln);box-shadow:0 18px 40px -26px rgba(10,31,68,.4)}
+.est h3{font:600 1rem var(--head)}
+.est p.t{color:var(--mut);font-size:.88rem;margin:.2rem 0 1rem}
+.est dl{display:grid;grid-template-columns:1fr auto;gap:.55rem 1rem;font-size:.95rem}
+.est dt{color:var(--mut)}.est dd{margin:0;text-align:right}
+.est .tot{border-top:1px solid var(--ln);padding-top:.7rem;margin-top:.4rem;font-weight:600;grid-column:1/-1;display:flex;justify-content:space-between}
+.est .nt{margin-top:1rem;font-size:.82rem;color:var(--mut)}
+.band{background:var(--ice);border-radius:32px;padding:2.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chip{font:500 .95rem Inter;padding:.6rem 1.1rem;border-radius:999px;border:1px solid #9db8e0;background:transparent;cursor:pointer;transition:all .25s;color:var(--ch)}
+.chip:hover{transform:translateY(-2px)}
+.chip[aria-pressed=true]{background:var(--ch);color:#fff;border-color:var(--ch)}
+.need{background:var(--iv);border-radius:22px;padding:1.5rem}
+.need h3{font:500 1.35rem var(--serif)}.need ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--mut)}.need li{margin:.35rem 0}
+.faq{margin-top:1.8rem;border-top:1px solid var(--ln)}
+.faq button{display:flex;width:100%;justify-content:space-between;gap:1rem;background:none;border:0;border-bottom:1px solid var(--ln);padding:1.2rem 0;font:600 1.05rem var(--head);text-align:left;cursor:pointer;color:var(--ch)}
+.faq button span{color:var(--te);font-size:1.4rem;line-height:1;transition:transform .3s}
+.faq button[aria-expanded=true] span{transform:rotate(45deg)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.ans.open{grid-template-rows:1fr}
+.ans>div{overflow:hidden}.ans p{padding:1rem 0 1.2rem;color:var(--mut);border-bottom:1px solid var(--ln)}
+.final{background:var(--ch);color:var(--iv);border-radius:32px;padding:3rem 2rem;text-align:center}
+.final h2{color:#fff}.final p{color:#b9c8e4;margin:.8rem auto 1.6rem;max-width:32rem}
+.final .btn{background:var(--y);color:var(--ch)!important}.final .btn:hover{background:#ffd54d}
+.final .chips{justify-content:center;margin:0 0 1.4rem}
+.final .chip{border-color:#3b5280;color:#e3ebf6}.final .chip[aria-pressed=true]{background:var(--y);color:var(--ch);border-color:var(--y)}
+footer{border-top:1px solid var(--ln);margin-top:3rem;padding:1.6rem 0 2.4rem;font-size:.88rem;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.js [data-r]{opacity:0;transform:translateX(36px);transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.js [data-r=l]{transform:translateX(-36px)}
+.js [data-r].in{opacity:1;transform:none}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:2.8rem;gap:2rem}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:1.6rem}nav a:not(.btn){display:none}.temp{font-size:4.8rem}.band{padding:1.6rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js [data-r]{opacity:1;transform:none;transition:none}}
+.herobg{background:linear-gradient(160deg,#0b3d91,#0a2a66);color:#fff}
+.herobg h1{color:#fff}.herobg .lead{color:#c9d8f3}
+.herobg .btn{background:var(--y);color:var(--ch)!important}.herobg .btn:hover{background:#ffd54d}
+.herobg .btn.ghost{background:transparent;color:#fff!important;border:1px solid rgba(255,255,255,.45)}.herobg .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.herobg .gauge{box-shadow:0 24px 50px -24px rgba(0,0,0,.55)}.herobg .gauge .btn{background:var(--ch);color:#fff!important}.herobg .gauge .btn:hover{background:var(--te)}
+</style>
+</head>
+<body>
+<div class="sb">This is a sample site by Kayaframe. Want one for your business? <a data-wa href="#">Message us on WhatsApp</a></div>
+<header><div class="wrap bar"><a class="logo" href="#top">Frostline<b>.</b></a><nav aria-label="Main"><a href="#fix">Services</a><a href="#why">Why Frostline</a><a href="#faq">Questions</a><a class="btn" data-wa data-x="I tried the sample's main button" href="#">Book a repair</a></nav></div></header>
+<main id="top">
+<div class="herobg"><div class="wrap hero"><div>
+<h1>Warm fridge? We fix it before the food goes off.</h1>
+<p class="lead">Fridge, freezer and appliance repairs in Germiston. Send us a photo on WhatsApp, and you get a fixed price before we pick up a tool.</p>
+<div class="cta"><a class="btn" data-wa data-x="I tried the sample's booking button" href="#">Book a repair</a><a class="btn ghost" href="#fix">See what we repair</a></div></div>
+<div class="gauge" id="gauge" data-r><h2>What temperature is your fridge?</h2><small>Drag to match the display, or your thermometer</small>
+<div class="temp" id="temp" aria-live="polite">9&deg;C</div>
+<p class="say" id="say"></p>
+<input type="range" id="t" min="0" max="12" step="0.1" value="9" aria-label="Fridge temperature in degrees Celsius">
+<div class="ends"><span>0&deg;C</span><span>12&deg;C</span></div>
+<a class="btn" id="gcta" data-wa href="#">Book a fridge repair</a></div></div></div>
+<div class="wrap"><ul class="pills"><li>Defy</li><li>Samsung</li><li>LG</li><li>Bosch</li><li>Hisense</li><li>Whirlpool</li><li>KIC</li><li>Smeg</li></ul></div>
+
+<div class="wrap"><section id="fix"><h2 data-r="l">What we repair</h2><p class="sub" data-r="l">Homes, shops and restaurants. If your appliance is not on the list, message us and we will tell you honestly if we can help.</p>
+<div class="cards"><div class="card" data-r><h3>Fridges and freezers</h3><p>Not cooling, ice build-up, leaking water, noisy compressors and faulty door seals.</p><a class="more" data-wa data-x="I tried the sample for: fridges and freezers" href="#">Book this &rarr;</a></div>
+<div class="card" data-r><h3>Cold rooms and display fridges</h3><p>Fast call-outs for shops, butcheries and restaurants where every warm hour costs stock.</p><a class="more" data-wa data-x="I tried the sample for: cold rooms and display fridges" href="#">Get a quote &rarr;</a></div>
+<div class="card" data-r><h3>Washing machines and dryers</h3><p>Won't drain, won't spin, leaking or tripping the power. We fix most faults on the first visit.</p><a class="more" data-wa data-x="I tried the sample for: washing machines and dryers" href="#">Book this &rarr;</a></div>
+<div class="card" data-r><h3>Stoves and ovens</h3><p>Elements, thermostats, igniters and door seals, for electric and gas stoves.</p><a class="more" data-wa data-x="I tried the sample for: stoves and ovens" href="#">Book this &rarr;</a></div>
+<div class="card" data-r><h3>Dishwashers and microwaves</h3><p>Not draining, not heating or not starting. We tell you if a repair is worth it before you pay.</p><a class="more" data-wa data-x="I tried the sample for: dishwashers and microwaves" href="#">Get a quote &rarr;</a></div>
+<div class="card" data-r><h3>Something else?</h3><p>Not sure what is wrong? Send a photo and the brand, and we will tell you what we think.</p><a class="more" data-wa data-x="I tried the sample for: something else?" href="#">Ask us &rarr;</a></div></div></section></div>
+
+<div class="wrap"><section id="why"><div class="split"><div class="est" data-r="l"><h3>Example quote</h3><p class="t">Sent on WhatsApp before any work starts</p><dl><dt>Appliance</dt><dd>Side-by-side fridge, not cooling</dd><dt>Fault found</dt><dd>Fan motor has failed</dd><dt>Part</dt><dd>R650</dd><dt>Labour</dt><dd>R450</dd><div class="tot"><span>Total</span><span>R1,100</span></div></dl><p class="nt">Example only. Your quote shows your own fault, part and price, and you approve it first.</p></div>
+<div class="rows"><h2 data-r style="margin-bottom:1rem">Why customers come back</h2>
+<div data-r><h3>Fixed price first</h3><p>You approve the quote before we start. If we find something extra, we call you and you decide.</p></div>
+<div data-r><h3>Honest advice</h3><p>If a repair costs more than the appliance is worth, we tell you, even if it means no job for us.</p></div>
+<div data-r><h3>Repairs come with a guarantee</h3><p>Parts and labour are covered for 90 days, so you are not left with the same fault.</p></div></div></div></section></div>
+
+<div class="wrap"><div class="band" data-r><div class="split" style="align-items:start"><div><h2>What is it doing?</h2><p class="sub">Tap what you are seeing and we will tell you what usually causes it.</p><div class="chips" id="sym" role="group" aria-label="Problems"></div><p id="st" aria-live="polite" style="margin-top:1.2rem;min-height:4.4rem;font-weight:500">Pick a problem above.</p><a class="btn" id="scta" data-wa href="#">Book a repair</a></div>
+<div class="need"><h3>What to send us</h3><ul><li>A photo of the appliance and the fault</li><li>The brand and model number, usually on a sticker inside the door or on the back</li><li>Your suburb, so we can tell you when we can come</li></ul></div></div></div></div>
+
+<div class="wrap"><section id="faq" style="padding-top:2rem"><h2 data-r="l">Questions we get asked</h2>
+<div class="faq" id="faq-list"><div><button aria-expanded="false" aria-controls="q1">Do you charge a call-out fee?<span>+</span></button><div id="q1" class="ans"><div><p>You get the price on WhatsApp first. If you approve the repair, the call-out is included. If you decline after we have diagnosed the fault, a small diagnostic fee applies.</p></div></div></div>
+<div><button aria-expanded="false" aria-controls="q2">Do you repair shop and restaurant cold rooms?<span>+</span></button><div id="q2" class="ans"><div><p>Yes. Commercial cold rooms and display fridges get priority call-outs, because every warm hour puts stock at risk.</p></div></div></div>
+<div><button aria-expanded="false" aria-controls="q3">How fast can you come?<span>+</span></button><div id="q3" class="ans"><div><p>For fridges and freezers we aim for the same day or the next working day in Germiston and the East Rand. Message us in the morning for the best chance.</p></div></div></div>
+<div><button aria-expanded="false" aria-controls="q4">Is it worth repairing my old appliance?<span>+</span></button><div id="q4" class="ans"><div><p>Often yes. As a rule, if the repair costs less than half the price of a new one, it is worth fixing. We will tell you straight.</p></div></div></div></div></section></div>
+
+<div class="wrap"><div class="final" data-r><h2>Want a site like this?</h2><p>This is a Kayaframe sample. Tell us what kind of business you run, and WhatsApp opens with your message ready to send. R2,500 once-off.</p><div class="chips" id="biz" role="group" aria-label="Business type"></div><a class="btn" id="fcta" data-wa href="#">What can Kayaframe do for my business?</a></div></div>
+</main>
+<footer><div class="wrap"><span>&copy; 2026 Frostline Refrigeration &amp; Appliance Repairs (sample business)</span><span>Sample site designed by <a href="https://kayaframe.pages.dev">Kayaframe</a></span></div></footer>
+<script>
+(function(){
+var WA="27752967074",MSG="Hey Kayaframe, I liked my experience with this sample. What can you do for my business?";
+function link(a,x){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(MSG+(x?" ("+x+".)":""));a.target="_blank";a.rel="noopener"}
+document.querySelectorAll("a[data-wa]").forEach(function(a){link(a,a.dataset.x)});
+var d=document.documentElement;d.classList.add("js");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll("[data-r]").forEach(function(el,i){el.style.transitionDelay=(i%3)*.08+"s";io.observe(el)});
+document.querySelectorAll("#faq-list button").forEach(function(b){b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));document.getElementById(b.getAttribute("aria-controls")).classList.toggle("open",!o)})});
+
+// fridge temperature gauge
+var t=document.getElementById("t"),tp=document.getElementById("temp"),say=document.getElementById("say"),g=document.getElementById("gauge"),gc=document.getElementById("gcta");
+function gauge(){var v=+t.value,m,btn;
+if(v<=2){m="Very cold. Milk and vegetables can freeze, and the compressor may be overworking. Worth a check.";btn="Book a fridge check"}
+else if(v<=5){m="Safe zone. Food keeps well at this temperature. Nothing to fix.";btn="Just a question? Ask us"}
+else if(v<=8){m="Getting warm. Food spoils faster above 5\u00B0C, and a service may be all it needs.";btn="Book a fridge repair"}
+else{m="Too warm. Food is at risk. Move anything important to a cooler box and book a repair today.";btn="Book a fridge repair"}
+var c=mix(v),lab=Number(v.toFixed(1));
+tp.textContent=lab+"\u00B0C";tp.style.color=c.col;say.textContent=m;g.style.background=c.bg;gc.textContent=btn;link(gc,"My fridge is at "+lab+"\u00B0C")}
+// colours flow between stops as the slider moves
+var STOPS=[{v:0,bg:[214,230,251],col:[11,87,208]},{v:4,bg:[212,239,223],col:[28,107,58]},{v:7,bg:[255,234,181],col:[138,90,0]},{v:12,bg:[255,217,212],col:[179,38,30]}];
+function mix(v){var a=STOPS[0],b=STOPS[STOPS.length-1],i;for(i=0;i<STOPS.length-1;i++){if(v>=STOPS[i].v&&v<=STOPS[i+1].v){a=STOPS[i];b=STOPS[i+1];break}}
+var k=(v-a.v)/(b.v-a.v);function l(x,y){return x.map(function(n,j){return Math.round(n+(y[j]-n)*k)}).join(",")}
+return{bg:"rgb("+l(a.bg,b.bg)+")",col:"rgb("+l(a.col,b.col)+")"}}
+t.addEventListener("input",gauge);gauge();
+
+// symptom picker
+var sy=document.getElementById("sym"),so=document.getElementById("st"),sc=document.getElementById("scta");
+var S={"Fridge not cooling":"Often a failed fan, a dirty condenser or a faulty thermostat. We find the cause and quote before we start.","Freezer iced up":"Usually a blocked drain, a worn door seal or a defrost fault. Don't chip the ice, as that can damage the pipes.","Washing machine won't drain":"Commonly a blocked pump or hose. Switch it off at the wall and message us a photo of the error code.","Oven not heating":"Often a burnt-out element or a faulty thermostat. We test and quote before any parts are ordered.","Leaking water":"Could be a blocked drain, a cracked hose or a worn seal. Turn the water off at the tap and send us a photo."};
+Object.keys(S).forEach(function(k){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=k;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){[].forEach.call(sy.children,function(c){c.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");so.textContent=S[k];link(sc,"I tried the sample for: "+k.toLowerCase())});sy.appendChild(b)});
+
+// business type chips
+var fb=document.getElementById("biz"),fc=document.getElementById("fcta");
+["Panelbeating","Auto repair","Appliance repair","Steel or building","Something else"].forEach(function(x){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=x;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){[].forEach.call(fb.children,function(c){c.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");link(fc,"My business: "+x)});fb.appendChild(b)});
+})();
+</script>
+</body>
+</html>
